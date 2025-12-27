@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Playlist UI</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+    
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .playlist-container {
+      width: 360px;
+      background: #121212;
+      border-radius: 16px;
+      padding: 20px;
+      color: #fff;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .playlist-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .playlist-header img {
+      width: 70px;
+      height: 70px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .playlist-header h2 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .playlist-header p {
+      margin: 5px 0 0;
+      font-size: 13px;
+      color: #b3b3b3;
+    }
+
+    .song-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .song {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px;
+      border-radius: 8px;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+
+    .song:hover {
+      background: #1f1f1f;
+    }
+
+    .song-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .song-info img {
+      width: 45px;
+      height: 45px;
+      border-radius: 6px;
+      object-fit: cover;
+    }
+
+    .song-text h4 {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    .song-text p {
+      margin: 3px 0 0;
+      font-size: 12px;
+      color: #b3b3b3;
+    }
+
+    .song-duration {
+      font-size: 12px;
+      color: #b3b3b3;
+    }
+
+    .now-playing {
+      margin-top: 20px;
+      background: #1f1f1f;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .now-playing span {
+      font-size: 13px;
+      color: #1db954;
+      font-weight: bold;
+    }
+
+    .controls button {
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 16px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+    .controls button:hover {
+      color: #1db954;
+    }
+  </style>
+</head>
+<body>
+  <div class="playlist-container">
+    <div class="playlist-header">
+      <img src="https://via.placeholder.com/150" alt="Playlist Cover" />
+      <div>
+        <h2>My Playlist</h2>
+        <p>10 Songs • 35 mins</p>
+      </div>
+    </div>
+
+    <ul class="song-list">
+      <li class="song">
+        <div class="song-info">
+          <img src="https://via.placeholder.com/100" alt="Song" />
+          <div class="song-text">
+            <h4>Blinding Lights</h4>
+            <p>The Weeknd</p>
+          </div>
+        </div>
+        <span class="song-duration">3:20</span>
+      </li>
+
+      <li class="song">
+        <div class="song-info">
+          <img src="https://via.placeholder.com/100" alt="Song" />
+          <div class="song-text">
+            <h4>Shape of You</h4>
+            <p>Ed Sheeran</p>
+          </div>
+        </div>
+        <span class="song-duration">4:02</span>
+      </li>
+
+      <li class="song">
+        <div class="song-info">
+          <img src="https://via.placeholder.com/100" alt="Song" />
+          <div class="song-text">
+            <h4>Levitating</h4>
+            <p>Dua Lipa</p>
+          </div>
+        </div>
+        <span class="song-duration">3:23</span>
+      </li>
+    </ul>
+
+    <div class="now-playing">
+      <span>Now Playing</span>
+      <div class="controls">
+        <button>⏮</button>
+        <button>▶</button>
+        <button>⏭</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
